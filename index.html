@@ -2,155 +2,135 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Login</title>
-     <style>
-  body {
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Website</title>
+
+<style>
+
+/* GLOBAL SETTINGS */
+* {
+    box-sizing: border-box;
     margin: 0;
+    padding: 0;
+}
+
+html {
+    width: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
     padding: 20px;
     font-family: Arial, sans-serif;
-    background-color: fade white;
-  }
+    background: #f1f5f9;
+    overflow-x: hidden;
+}
 
-  .container {
+/* MAIN CONTAINER */
+.container {
     width: 100%;
-    max-width: 1000px;
-    margin-left: 1000;
-    margin-right: auto;
+    max-width: 1100px;
+    margin: auto;
     padding: 20px;
-    box-sizing: border-box;
-    background-color: green;
-    border-radius: 100px;
-  }
-</style>
-     <img src="image.jpeg"alt="image.jpeg">
-      </div>
-<div>          
-<P>UPDATED</P>
-<p><L>---Files---</L></p>
-<p>------Links------</l> </p>
-</div>
-     <style>
-    .feedback-box {
-      max-width: 450px;
-      padding: 25px;
-      margin: 20px 0;
-      background: #ffffff;
-      border: 1px solid #ddd;
-      border-radius: 12px;
-      font-family: Arial, sans-serif;
-      box-sizing: border-box;
-    }
+    background: white;
+    border-radius: 15px;
+}
 
-    .feedback-box h2 {
-      color: green;
-      margin-top: 0;
-    }
+/* IMAGE */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 10px;
+}
 
-    .feedback-box p {
-      color: darkred;
-    }
+/* HEADINGS */
+h1 {
+    font-size: clamp(24px, 4vw, 36px);
+    margin: 20px 0;
+    color: #1e293b;
+}
 
-    .feedback-box input,
-    .feedback-box textarea {
-      width: 100%;
-      padding: 12px;
-      margin: 8px 0 15px;
-      border: 1px solid #ccc;
-      border-radius: 6px;
-      box-sizing: border-box;
-      font-size: 15px;
-    }
+p {
+    margin: 12px 0;
+    line-height: 1.6;
+}
 
-    .feedback-box textarea {
-      height: 120px;
-      resize: vertical;
-    }
+/* FEEDBACK FORM */
+.feedback-box {
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    margin: 25px 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
+}
 
-    .feedback-box button {
-      width: 100%;
-      padding: 13px;
-      background: #25D366;
-      color: purple;
-      border: none;
-      border-radius: 6px;
-      font-size: 16px;
-      font-weight: bold;
-      cursor: pointer;
-    }
+.feedback-box h2 {
+    color: green;
+    margin-bottom: 12px;
+}
 
-    .feedback-box button:hover {
-      background: green;
-    }
-  </style>
-</head>
+.feedback-box p {
+    color: darkred;
+}
 
-<body>
+.feedback-box label {
+    display: block;
+    margin-top: 12px;
+}
 
-  <div class="feedback-box">
-    <h2>Send Me Message</h2>
-    <p>Have feedback or a question? Contact me below.</p>
+.feedback-box input,
+.feedback-box textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
 
-    <form onsubmit="sendMessage(event)">
-      <label for="name">Your Name</label>
-      <input type="text" id="name"
-             placeholder="Enter your name" required>
+.feedback-box textarea {
+    min-height: 120px;
+    resize: vertical;
+}
 
-      <label for="phone">Your Phone Number</label>
-      <input type="tel" id="phone"
-             placeholder="Enter your phone number" required>
+.feedback-box button {
+    width: 100%;
+    padding: 14px;
+    background: #25D366;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
 
-      <label for="message">Your Message / Feedback</label>
-      <textarea id="message"
-                placeholder="Write your message here..."
-                required></textarea>
+.feedback-box button:hover {
+    background: green;
+}
 
-      <button type="submit">Send Message on WhatsApp</button>
-    </form>
-  </div>
-
-  <script>
-    function sendMessage(event) {
-      event.preventDefault();
-
-      const name = document.getElementById("name").value.trim();
-      const phone = document.getElementById("phone").value.trim();
-      const message = document.getElementById("message").value.trim();
-
-      const myNumber = "111";
-
-      const text =
-        "Customer Feedback\n\n" +
-        "Name: " + name + "\n" +
-        "Customer Phone: " + phone + "\n" +
-        "Message: " + message;
-
-      const url =
-        "https://wa.me/" + myNumber +
-        "?text=" + encodeURIComponent(text);
-
-      window.open(url, "_blank");
-    }
-  </script>
-
-</body>
-</html>
-      
-        <label>UPDATED</label>
-       
-     <style>
-  .menu-boxes {
+/* MENU */
+.menu-boxes {
     display: flex;
+    flex-wrap: wrap;
     gap: 15px;
+    width: 100%;
     max-width: 800px;
     margin: 20px 0;
-    flex-wrap: wrap;
-    font-family: Arial, sans-serif;
-  }
+}
 
-  .menu-box {
-    flex: 1;
-    min-width: 130px;
-    padding: 25px 15px;
+.menu-box {
+    flex: 1 1 180px;
+    padding: 22px 15px;
     text-align: center;
     background: #1e293b;
     color: white;
@@ -158,48 +138,217 @@
     text-decoration: none;
     font-size: 18px;
     font-weight: bold;
-    box-sizing: border-box;
     transition: background 0.3s;
-  }
+}
 
-  .menu-box:hover {
+.menu-box:hover {
     background: #2563eb;
-  }
+}
+
+/* DOWNLOAD LINKS */
+.download-links {
+    width: 100%;
+    max-width: 800px;
+}
+
+.download-links a {
+    display: inline-block;
+    color: #0756b5;
+    font-size: 17px;
+    padding: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+.download-links a:hover {
+    color: green;
+}
+
+/* PHONE RESPONSIVENESS */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 8px;
+    }
+
+    .container {
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    .feedback-box {
+        max-width: 100%;
+        padding: 15px;
+    }
+
+    .menu-box {
+        flex-basis: 100%;
+    }
+
+    .feedback-box button {
+        font-size: 15px;
+    }
+}
+
+/* TABLET RESPONSIVENESS */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+}
+
 </style>
+</head>
 
-<div class="menu-boxes">
+<body>
 
-  <a href="index.html" class="menu-box">
-    Welcome
-  </a>
+<div class="container">
 
- 
+    <!-- WEBSITE IMAGE -->
+    <img src="image.jpeg" alt="Website Image">
+
+    <!-- FEEDBACK FORM -->
+    <div class="feedback-box">
+
+        <h2>Send Me Message</h2>
+
+        <p>
+            Have feedback or a question?
+            Contact me below.
+        </p>
+
+        <form onsubmit="sendMessage(event)">
+
+            <label for="name">Your Name</label>
+
+            <input type="text"
+                   id="name"
+                   placeholder="Enter your name"
+                   required>
+
+            <label for="phone">Your Phone Number</label>
+
+            <input type="tel"
+                   id="phone"
+                   placeholder="Enter your phone number"
+                   required>
+
+            <label for="message">Your Message / Feedback</label>
+
+            <textarea id="message"
+                      placeholder="Write your message here..."
+                      required></textarea>
+
+            <button type="submit">
+                Send Message on WhatsApp
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- UPDATED SECTION -->
+    <p>UPDATED</p>
+
+    <p><strong>--- Files ---</strong></p>
+
+    <p><strong>------ Links ------</strong></p>
+
+    <!-- MENU -->
+    <div class="menu-boxes">
+
+        <a href="index.html" class="menu-box">
+            Welcome
+        </a>
+
+    </div>
+
+    <!-- UPDATED VPN FILES -->
+    <h1>UPDATED VPN FILES</h1>
+
+    <div class="download-links">
+
+        <p>
+            <a href="Airtel20dark%202.kenya">
+                saf cap 2
+            </a>
+        </p>
+
+        <p>
+            <a href="Airtel%20file.ehi" download>
+                Airtel file.ehi
+            </a>
+        </p>
+
+        <p>
+            <a href="Airtel%20new%20(1).dark" download>
+                Airtel New Dark
+            </a>
+        </p>
+
+        <p>
+            <a href="Airtel%20CloudFront.RT" download>
+                Airtel CloudFront.RT
+            </a>
+        </p>
+
+        <p>
+            <a href="Airtel%20capped.RT" download>
+                Airtel capped.RT
+            </a>
+        </p>
+
+        <p>
+            <a href="Airtel%20kenya.dark" download>
+                Airtel kenya.dark
+            </a>
+        </p>
+
+        <p>
+            <a href="Ome.TV.apk" download>
+                Omeapp connect
+            </a>
+        </p>
+
+    </div>
 
 </div>
 
-            <h1> UPDATED VPN FILES </h2>
-<p>
-<a href=Airtel20dark%202.kenya> saf cap 2</a> 
-     <p>
-<a href="Airtel%20file.ehi"download>Airtel file.ehi</a>
-     </p>
-     <p>
-<a href="Airtel%20new%20(1).dark"download> Airtel New Dark </a>
-     </p>
-<P>
-<a href="Airtel%20CloudFront.RT"download> Airtel CloudFront.RT </a>
-</P> 
-<p> 
-<a href="Airtel%20capped.RT"download> Airtel capped.RT </a>
-</p>
-<p> 
-<a href="Airtel%20kenya.dark"download> Airtel kenya.dark </a>
-</p>
-<p> <a href="Ome.TV.apk"download> Omeapp connect</a> </p>
-</head>
-<body>
+<!-- WHATSAPP FUNCTION -->
+<script>
 
+function sendMessage(event) {
 
+    event.preventDefault();
 
-</body>          
+    const name = document.getElementById("name").value.trim();
+
+    const phone = document.getElementById("phone").value.trim();
+
+    const message = document.getElementById("message").value.trim();
+
+    /* REPLACE WITH YOUR WHATSAPP NUMBER */
+    const myNumber = "111";
+
+    const text =
+        "Customer Feedback\n\n" +
+        "Name: " + name + "\n" +
+        "Customer Phone: " + phone + "\n" +
+        "Message: " + message;
+
+    const url =
+        "https://wa.me/" + myNumber +
+        "?text=" + encodeURIComponent(text);
+
+    window.open(url, "_blank");
+
+}
+
+</script>
+
+</body>
 </html>
