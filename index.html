@@ -5,6 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>My Website</title>
+  <button onclick="changeMode()">🌙 Change Theme</button>
+    body {
+    background-color: white;
+    color: black;
+    transition: 0.4s;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+    <script>
+function changeMode() {
+    document.body.classList.toggle("dark-mode");
+}
+</script>
+</script>
 
 <style>
 
