@@ -35,7 +35,7 @@ function changeMode() {
     width: 100%;
     overflow: hidden;
     background:black;
-    color: black;
+    color: violet;
     padding: 12px 0;
     margin: 10px 0;
     border-radius: 8px;
@@ -463,14 +463,45 @@ function sendMessage(event) {
 </head>
 
 <body>
+  <style>
+#protected {
+  display: none;
+}
+</style>
 
-    <h2>Download KevoTunnel</h2>
+<div id="login">
+  <h3>Enter Password</h3>
+  <input type="password" id="pass" placeholder="Enter password">
+  <button onclick="unlock()">Open Website</button>
+  <p id="error" style="color:red;"></p>
+</div>
 
-    <p>Get the latest version of our application.</p>
+<div id="protected">
+  <h2>Welcome!</h2>
+  <p>You have successfully unlocked the website.</p>
+</div>
+
+<script>
+function unlock() {
+  const password = "12345";
+
+  if (document.getElementById("pass").value === password) {
+    document.getElementById("login").style.display = "none";
+    document.getElementById("protected").style.display = "block";
+  } else {
+    document.getElementById("error").innerText =
+      "Incorrect password!";
+  }
+}
+</script>
+
+    <h2>APKS</h2>
+
+    <p>Download,install,import neither of the File specifically.</p>
 
     <a class="download-btn"
        href="https://github.com/kradesh/web/releases/latest/download/KevoTunnel-2.3-arm64-v8a.apk">
-       ⬇️ Download APK
+       ⬇️ Kevo tnnl
     </a>
 
 
