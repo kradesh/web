@@ -462,57 +462,39 @@ function sendMessage(event) {
     </style>
 </head>
   </body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<style>
-#protected {
-  display: none;
-}
-</style>
-
+  <!-- Password section -->
 <div id="login">
-  <h3>Enter Password</h3>
-  <input type="password" id="pass" placeholder="Enter password">
-  <button onclick="unlock()">Open Website</button>
-  <p id="error" style="color:red;"></p>
+    <h3>Enter Password</h3>
+    <input type="password" id="pass"
+           placeholder="Enter password">
+    <button onclick="unlock()">Open Website</button>
+    <p id="error"></p>
 </div>
 
-<div id="protected">
-  <h2>Welcome!</h2>
-  <p>You have successfully unlocked the website.</p>
+<!-- Hidden APK section -->
+<div id="protected" style="display:none;">
+
+    <h2>APKS</h2>
+
+    <p>Download, install and import your files.</p>
+
+    <a href="https://github.com/kradesh/web/releases/latest/download/KevoTunnel-2.3-arm64-v8a.apk">
+        ⬇️ Kevo Tunnel
+    </a>
+
 </div>
 
 <script>
 function unlock() {
-  const password = "12345";
+    const password = "1234";
 
-  if (document.getElementById("pass").value === password) {
-    document.getElementById("login").style.display = "none";
-    document.getElementById("protected").style.display = "block";
-  } else {
-    document.getElementById("error").innerText =
-      "Incorrect password!";
-  }
+    if (document.getElementById("pass").value === password) {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("protected").style.display = "block";
+    } else {
+        document.getElementById("error").innerText =
+            "Incorrect password!";
+    }
 }
 </script>
-
-<body>
- 
-    <h2>APKS</h2>
-
-    <p>Download,install,import neither of the File specifically.</p>
-
-    <a class="download-btn"
-       href="https://github.com/kradesh/web/releases/latest/download/KevoTunnel-2.3-arm64-v8a.apk">
-       ⬇️ Kevo tnnl
-    </a>
-
-
-  </body>
-    
-</body>
 </html>
